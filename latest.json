@@ -1,15 +1,15 @@
 {
   "desktop": {
-    "version": "1.3.20",
-    "notes": "Faster sports guide channel indexing and matching, strict country isolation so channels stay within the requested country and qualifier, and automatic mapping of UK HBO Max listings to UK TNT Sports feeds.",
-    "macArm64": "https://github.com/okassama/oktv-releases/releases/download/latest/OKTV-Player-1.3.20-arm64.dmg",
-    "win": "https://github.com/okassama/oktv-releases/releases/download/latest/OKTV-Player-Setup-1.3.20.exe"
+    "version": "1.3.21",
+    "notes": "Strict UK HBO Max / Discovery+ matching (no false multi-channel TNT expansion), suppressed redundant OTT wrapper rows, Live Event / PPV match feeds section, UHD/4K stream preference, and cleaner broadcaster labels.",
+    "macArm64": "https://github.com/okassama/oktv-releases/releases/download/latest/OKTV-Player-1.3.21-arm64.dmg",
+    "win": "https://github.com/okassama/oktv-releases/releases/download/latest/OKTV-Player-Setup-1.3.21.exe"
   },
   "android": {
-    "version": "2.9.15",
-    "versionCode": 90,
-    "url": "https://github.com/okassama/oktv-releases/releases/download/latest/OKTV-Stream-AndroidTV-2.9.15.apk",
-    "notes": "Faster sports guide channel matching, strict country and channel qualifier matching, and UK HBO Max mapping to UK TNT Sports channels."
+    "version": "2.9.16",
+    "versionCode": 91,
+    "url": "https://github.com/okassama/oktv-releases/releases/download/latest/OKTV-Stream-AndroidTV-2.9.16.apk",
+    "notes": "Overhauled player stability and fast channel zapping with backup stream failover, strict UK HBO Max / Discovery+ matching, Live Event / PPV feeds, virtual Favourites & Recents Live TV categories, async search & non-blocking startup, and pin-to-broadcaster support."
   },
-  "updated": "2026-11-29T12:53:00.000Z"
+  "updated": "2026-11-29T13:41:00.000Z"
 }
