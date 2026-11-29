@@ -1,15 +1,15 @@
 {
   "desktop": {
-    "version": "1.3.19",
-    "notes": "Upgraded Movies and Series sorting with resilient numeric ID and rating extraction across Default, Recently Added, Popular, A-Z, and Z-A.",
-    "macArm64": "https://github.com/okassama/oktv-releases/releases/download/latest/OKTV-Player-1.3.19-arm64.dmg",
-    "win": "https://github.com/okassama/oktv-releases/releases/download/latest/OKTV-Player-Setup-1.3.19.exe"
+    "version": "1.3.20",
+    "notes": "Faster sports guide channel indexing and matching, strict country isolation so channels stay within the requested country and qualifier, and automatic mapping of UK HBO Max listings to UK TNT Sports feeds.",
+    "macArm64": "https://github.com/okassama/oktv-releases/releases/download/latest/OKTV-Player-1.3.20-arm64.dmg",
+    "win": "https://github.com/okassama/oktv-releases/releases/download/latest/OKTV-Player-Setup-1.3.20.exe"
   },
   "android": {
-    "version": "2.9.14",
-    "versionCode": 89,
-    "url": "https://github.com/okassama/oktv-releases/releases/download/latest/OKTV-Stream-AndroidTV-2.9.14.apk",
-    "notes": "Separated direct sideload builds from Google Play Store distribution while keeping direct in-app updates unchanged."
+    "version": "2.9.15",
+    "versionCode": 90,
+    "url": "https://github.com/okassama/oktv-releases/releases/download/latest/OKTV-Stream-AndroidTV-2.9.15.apk",
+    "notes": "Faster sports guide channel matching, strict country and channel qualifier matching, and UK HBO Max mapping to UK TNT Sports channels."
   },
-  "updated": "2026-11-27T14:21:00.000Z"
+  "updated": "2026-11-29T12:40:10.000Z"
 }
