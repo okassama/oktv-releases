@@ -11,5 +11,5 @@
     "url": "https://github.com/okassama/oktv-releases/releases/download/latest/OKTV-Stream-AndroidTV-2.9.16.apk",
     "notes": "Overhauled player stability and fast channel zapping with backup stream failover, strict UK HBO Max / Discovery+ matching, Live Event / PPV feeds, virtual Favourites & Recents Live TV categories, async search & non-blocking startup, and pin-to-broadcaster support."
   },
-  "updated": "2026-11-29T13:41:00.000Z"
+  "updated": "2026-11-29T13:46:00.000Z"
 }
