@@ -11,5 +11,5 @@
     "url": "https://github.com/okassama/oktv-releases/releases/download/latest/OKTV-Stream-AndroidTV-2.9.17.apk",
     "notes": "Removed pin-to-broadcaster UI so unmatched channels cleanly show 'Not in this playlist', and improved sports channel matching for Hub Premier (1-11), Hub Sports, NBCSN, and Sky Sports 4K/UHD & Ultra HDR feeds."
   },
-  "updated": "2026-11-30T00:13:00.000Z"
+  "updated": "2026-11-30T00:18:00.000Z"
 }
